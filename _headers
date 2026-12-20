@@ -5,3 +5,147 @@
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000
+
+/solucoes/axe-dispatch
+  Link: <https://axesistemas.com.br/solucoes/axe-dispatch>; rel="canonical"
+
+/solucoes/axe-despacho-mobile
+  Link: <https://axesistemas.com.br/solucoes/axe-despacho-mobile>; rel="canonical"
+
+/solucoes/axe-diagrampro-ai
+  Link: <https://axesistemas.com.br/solucoes/axe-diagrampro-ai>; rel="canonical"
+
+/solucoes/axe-guardiao
+  Link: <https://axesistemas.com.br/solucoes/axe-guardiao>; rel="canonical"
+
+/solucoes/axe-fomento
+  Link: <https://axesistemas.com.br/solucoes/axe-fomento>; rel="canonical"
+
+/solucoes/axe-pabx
+  Link: <https://axesistemas.com.br/solucoes/axe-pabx>; rel="canonical"
+
+/solucoes/axe-voice-desktop
+  Link: <https://axesistemas.com.br/solucoes/axe-voice-desktop>; rel="canonical"
+
+/solucoes/axe-wfm
+  Link: <https://axesistemas.com.br/solucoes/axe-wfm>; rel="canonical"
+
+/solucoes/axe-convites-studio
+  Link: <https://axesistemas.com.br/solucoes/axe-convites-studio>; rel="canonical"
+
+/solucoes/axe-crm
+  Link: <https://axesistemas.com.br/solucoes/axe-crm>; rel="canonical"
+
+/solucoes/axe-signature
+  Link: <https://axesistemas.com.br/solucoes/axe-signature>; rel="canonical"
+
+/solucoes/axe-alertas
+  Link: <https://axesistemas.com.br/solucoes/axe-alertas>; rel="canonical"
+
+/solucoes/axe-geoespacial
+  Link: <https://axesistemas.com.br/solucoes/axe-geoespacial>; rel="canonical"
+
+/solucoes/axe-gestao-de-tickets
+  Link: <https://axesistemas.com.br/solucoes/axe-gestao-de-tickets>; rel="canonical"
+
+/solucoes/axe-divulgacao
+  Link: <https://axesistemas.com.br/solucoes/axe-divulgacao>; rel="canonical"
+
+/solucoes/axe-diagram-studio
+  Link: <https://axesistemas.com.br/solucoes/axe-diagram-studio>; rel="canonical"
+
+/solucoes/axe-dispatch-en
+  Link: <https://axesistemas.com.br/solucoes/axe-dispatch-en>; rel="canonical"
+
+/solucoes/axe-dispatch-es
+  Link: <https://axesistemas.com.br/solucoes/axe-dispatch-es>; rel="canonical"
+
+/solucoes/axe-despacho-mobile-en
+  Link: <https://axesistemas.com.br/solucoes/axe-despacho-mobile-en>; rel="canonical"
+
+/solucoes/axe-despacho-mobile-es
+  Link: <https://axesistemas.com.br/solucoes/axe-despacho-mobile-es>; rel="canonical"
+
+/solucoes/axe-diagrampro-ai-en
+  Link: <https://axesistemas.com.br/solucoes/axe-diagrampro-ai-en>; rel="canonical"
+
+/solucoes/axe-diagrampro-ai-es
+  Link: <https://axesistemas.com.br/solucoes/axe-diagrampro-ai-es>; rel="canonical"
+
+/solucoes/axe-guardiao-en
+  Link: <https://axesistemas.com.br/solucoes/axe-guardiao-en>; rel="canonical"
+
+/solucoes/axe-guardiao-es
+  Link: <https://axesistemas.com.br/solucoes/axe-guardiao-es>; rel="canonical"
+
+/solucoes/axe-fomento-en
+  Link: <https://axesistemas.com.br/solucoes/axe-fomento-en>; rel="canonical"
+
+/solucoes/axe-fomento-es
+  Link: <https://axesistemas.com.br/solucoes/axe-fomento-es>; rel="canonical"
+
+/solucoes/axe-pabx-en
+  Link: <https://axesistemas.com.br/solucoes/axe-pabx-en>; rel="canonical"
+
+/solucoes/axe-pabx-es
+  Link: <https://axesistemas.com.br/solucoes/axe-pabx-es>; rel="canonical"
+
+/solucoes/axe-voice-desktop-en
+  Link: <https://axesistemas.com.br/solucoes/axe-voice-desktop-en>; rel="canonical"
+
+/solucoes/axe-voice-desktop-es
+  Link: <https://axesistemas.com.br/solucoes/axe-voice-desktop-es>; rel="canonical"
+
+/solucoes/axe-wfm-en
+  Link: <https://axesistemas.com.br/solucoes/axe-wfm-en>; rel="canonical"
+
+/solucoes/axe-wfm-es
+  Link: <https://axesistemas.com.br/solucoes/axe-wfm-es>; rel="canonical"
+
+/solucoes/axe-convites-studio-en
+  Link: <https://axesistemas.com.br/solucoes/axe-convites-studio-en>; rel="canonical"
+
+/solucoes/axe-convites-studio-es
+  Link: <https://axesistemas.com.br/solucoes/axe-convites-studio-es>; rel="canonical"
+
+/solucoes/axe-crm-en
+  Link: <https://axesistemas.com.br/solucoes/axe-crm-en>; rel="canonical"
+
+/solucoes/axe-crm-es
+  Link: <https://axesistemas.com.br/solucoes/axe-crm-es>; rel="canonical"
+
+/solucoes/axe-signature-en
+  Link: <https://axesistemas.com.br/solucoes/axe-signature-en>; rel="canonical"
+
+/solucoes/axe-signature-es
+  Link: <https://axesistemas.com.br/solucoes/axe-signature-es>; rel="canonical"
+
+/solucoes/axe-alertas-en
+  Link: <https://axesistemas.com.br/solucoes/axe-alertas-en>; rel="canonical"
+
+/solucoes/axe-alertas-es
+  Link: <https://axesistemas.com.br/solucoes/axe-alertas-es>; rel="canonical"
+
+/solucoes/axe-geoespacial-en
+  Link: <https://axesistemas.com.br/solucoes/axe-geoespacial-en>; rel="canonical"
+
+/solucoes/axe-geoespacial-es
+  Link: <https://axesistemas.com.br/solucoes/axe-geoespacial-es>; rel="canonical"
+
+/solucoes/axe-gestao-de-tickets-en
+  Link: <https://axesistemas.com.br/solucoes/axe-gestao-de-tickets-en>; rel="canonical"
+
+/solucoes/axe-gestao-de-tickets-es
+  Link: <https://axesistemas.com.br/solucoes/axe-gestao-de-tickets-es>; rel="canonical"
+
+/solucoes/axe-divulgacao-en
+  Link: <https://axesistemas.com.br/solucoes/axe-divulgacao-en>; rel="canonical"
+
+/solucoes/axe-divulgacao-es
+  Link: <https://axesistemas.com.br/solucoes/axe-divulgacao-es>; rel="canonical"
+
+/solucoes/axe-diagram-studio-en
+  Link: <https://axesistemas.com.br/solucoes/axe-diagram-studio-en>; rel="canonical"
+
+/solucoes/axe-diagram-studio-es
+  Link: <https://axesistemas.com.br/solucoes/axe-diagram-studio-es>; rel="canonical"
