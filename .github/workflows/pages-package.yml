@@ -1,0 +1,38 @@
+name: Pages package
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/build-pages.sh
+      - .github/workflows/pages-package.yml
+      - '*.html'
+      - '*.css'
+      - '*.js'
+      - _headers
+      - robots.txt
+      - sitemap.xml
+      - 'solucoes/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/build-pages.sh
+      - run: |
+          test "$(find dist -type f | wc -l)" -eq 57
+          test "$(find dist -name '*.html' | wc -l)" -eq 52
+          for f in index.html en.html es.html 404.html style.css app.js _headers robots.txt sitemap.xml; do
+            cmp "$f" "dist/$f"
+          done
+          for f in solucoes/*.html; do cmp "$f" "dist/$f"; done
+          test ! -e dist/README.md
+          test ! -e dist/.git
+          test ! -e dist/tests
+          test ! -e dist/scripts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pages-dist
+          path: dist/
