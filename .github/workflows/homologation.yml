@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -20,11 +20,12 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false @playwright/test@1.51.1 @axe-core/playwright@4.10.2 lighthouse@12.4.0
       - run: npx playwright install --with-deps chromium
-      - run: |
+      - id: server
+        run: |
           python -m http.server 8000 --bind 127.0.0.1 > /tmp/portfolio-server.log 2>&1 &
           curl --retry 10 --retry-connrefused --retry-delay 1 --fail http://127.0.0.1:8000/
       - run: npx playwright test tests/browser.spec.js --reporter=list
-      - if: always()
+      - if: ${{ !cancelled() && steps.server.outcome == 'success' }}
         run: |
           mkdir -p reports
           npx lighthouse http://127.0.0.1:8000/ --chrome-flags="--headless --no-sandbox" --output=json --output-path=reports/lighthouse.json --quiet
