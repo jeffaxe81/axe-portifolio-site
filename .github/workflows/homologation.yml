@@ -1,0 +1,38 @@
+name: Portfolio homologation
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false @playwright/test@1.51.1 @axe-core/playwright@4.10.2 lighthouse@12.4.0
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8000 --bind 127.0.0.1 > /tmp/portfolio-server.log 2>&1 &
+          curl --retry 10 --retry-connrefused --retry-delay 1 --fail http://127.0.0.1:8000/
+      - run: npx playwright test tests/browser.spec.js --reporter=list
+      - if: always()
+        run: |
+          mkdir -p reports
+          npx lighthouse http://127.0.0.1:8000/ --chrome-flags="--headless --no-sandbox" --output=json --output-path=reports/lighthouse.json --quiet
+          node -e "const r=require('./reports/lighthouse.json'); for(const k of ['performance','accessibility','best-practices','seo']) {const s=r.categories[k].score; console.log(k,s); if(s<0.9) process.exitCode=1}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: homologation-reports
+          path: |
+            reports/
+            test-results/
